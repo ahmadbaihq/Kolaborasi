@@ -1,0 +1,22 @@
+# Contoh OOP lan Error Handling ing JawaPy
+
+kelas Hero:
+    gawe __init__(iki, jeneng, peran):
+        iki.jeneng = jeneng
+        iki.peran = peran
+
+    gawe kenalan(iki):
+        balekke f"{iki.jeneng} ({iki.peran})"
+
+
+mathilda = Hero("Mathilda", "Support-Assassin")
+omong("Hero favorit:", mathilda.kenalan())
+
+omong("Nyoba pembagian nganggo nyoba/nompo/akhire:")
+nyoba:
+    hasil = 10 / 0
+    omong("Hasil:", hasil)
+nompo ZeroDivisionError dadi e:
+    omong("Ketangkep error:", e)
+akhire:
+    omong("Blok akhire tetep mlaku!")

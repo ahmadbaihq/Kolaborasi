@@ -1,0 +1,19 @@
+# Contoh dasar JawaPy: variabel, output, dan percabangan
+
+jeneng = "Mas Radit"
+umur = 19
+aktif = bener
+
+tampilke("=== Sugeng Rawuh ing JawaPy ===")
+tampilke("Jeneng:", jeneng)
+tampilke("Umur:", umur)
+
+nek umur >= 17 karo aktif:
+    tampilke("Status: Wis dewasa lan aktif ngoding!")
+utawa yen umur >= 13:
+    tampilke("Status: Isih remaja.")
+liyane:
+    tampilke("Status: Isih cilik.")
+
+# Contoh komentar: nek iki aja diganti dadi if
+tampilke("Teks iki aman: nek baleni gawe tampilke")

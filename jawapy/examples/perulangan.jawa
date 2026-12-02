@@ -1,0 +1,17 @@
+# Contoh perulangan: baleni (for), sajrone (while), mandeg (break), lanjut (continue)
+
+omong("1. Ngitung nganggo baleni + rentang:")
+baleni i ing rentang(1, 6):
+    nek i == 3:
+        omong("  (angka 3 diliwati nganggo lanjut)")
+        lanjut
+    omong("  Angka:", i)
+
+omong("2. Ngitung nganggo sajrone + mandeg:")
+itung = 0
+sajrone bener:
+    itung += 1
+    nek itung > 4:
+        omong("  Wis tekan wates, mandeg!")
+        mandeg
+    omong("  Iterasi ke-", itung)

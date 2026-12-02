@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyc
+build/
+dist/
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+CATATAN_PEMBUATAN.txt
+BLUEPRINT.md
